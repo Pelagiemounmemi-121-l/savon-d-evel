@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Savon D’Evel</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <!-- 🌱 Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">Savon D’Evel</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="evel.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="produit.html">Produits</a></li>
+          <li class="nav-item"><a class="nav-link" href="apropos.html">À propos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🧼 Section d'introduction -->
+ <section class="hero-section position-relative overflow-hidden">
+  <!-- Carousel Background -->
+ <div id="bgCarousel" class="carousel slide carousel-fade position-absolute top-0 start-0 w-100 h-100" data-bs-ride="carousel">
+
+    <div class="carousel-inner h-100"  >
+      <div class="carousel-item active h-100">
+        <img src="img/37f6441e-7279-4e24-a483-701545a68368.jpg" class="d-block w-100 h-100 object-fit-cover" style="filter: brightness(60%) blur(1px) grayscale(20%);" alt="savon 1" >
+      </div>
+      <div class="carousel-item h-100">
+        <img src="img/ab2faf73-1c69-48ed-b4c7-5de695aa223b.jpg" class="d-block w-100 h-100 object-fit-cover"style="filter: brightness(60%) blur(1px) grayscale(20%);" alt="Savon 2"  >
+      </div>
+      <div class="carousel-item h-100">
+        <img src="img/1e726cf7-ac3c-4fed-b17d-122b6282a987.jpg" class="d-block w-100 h-100 object-fit-cover" style="filter: brightness(60%) blur(1px) grayscale(20%);" alt="Savon 3"   >
+      </div>
+    </div>
+  </div>
+
+  <!-- Contenu en premier plan -->
+  <header class="container text-center py-5 position-relative z-3 text-white " data-aos="fade-up">
+    <h1>La pureté naturelle dans chaque savon</h1>
+    <p>Fabriqué avec soin, pour une peau douce et respectée.</p>
+    <a href="#" class="btn btn-custom mt-3" data-aos="zoom-in">Découvrir nos produits</a>
+  </header>
+</section>
+<!-- Contact Form Section -->
+<section class="container my-5" id="contact" data-aos="fade-up">
+  <h2 class="text-center mb-4">Envoyez-nous un message</h2>
+  <form id="contact-form" class="row g-3">
+    <div class="col-md-6">
+      <input type="text" class="form-control" id="name" placeholder="Votre nom" required>
+    </div>
+    <div class="col-md-6">
+      <input type="email" class="form-control" id="email" placeholder="Votre email" required>
+    </div>
+    <div class="col-12">
+      <textarea class="form-control" id="message" rows="5" placeholder="Votre message" required></textarea>
+    </div>
+    <div class="col-12 text-center">
+      <button type="submit" class="btn btn-custom">Envoyer</button>
+    </div>
+    <div id="form-status" class="text-center mt-3"></div>
+  </form>
+</section>
+
+<!-- Contact Info Section -->
+<section class="container my-5" id="infos-contact" data-aos="fade-up">
+  <h2 class="text-center mb-4">Nos coordonnées</h2>
+  <div class="row text-center">
+    <div class="col-md-4">
+      <i class="bi bi-envelope" style="font-size: 2rem;"></i>
+      <p class="mt-2">contact@savondlevel.com</p>
+    </div>
+    <div class="col-md-4">
+      <i class="bi bi-telephone" style="font-size: 2rem;"></i>
+      <p class="mt-2">+237 6 99 99 99 99</p>
+    </div>
+    <div class="col-md-4">
+      <i class="bi bi-geo-alt" style="font-size: 2rem;"></i>
+      <p class="mt-2">Douala, Cameroun</p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- 🌿 Footer -->
+<footer class="mt-5 pt-4 pb-3" style="background-color: #9caf88; color: #2c2c2c;" data-aos="fade-up">
+  <div class="container text-center">
+    <h5 class="mb-3">Savon D’Evel – L'art du soin naturel</h5>
+    <p class="mb-1">Contact : <a href="mailto:contact@savonddevel.com" style="color: #2c2c2c;">contact@savonddevel.com</a></p>
+    <p>Suivez-nous :
+      <a href="#" class="mx-1" style="color: #2c2c2c;"><i class="bi bi-facebook"></i></a>
+      <a href="#" class="mx-1" style="color: #2c2c2c;"><i class="bi bi-instagram"></i></a>
+      <a href="#" class="mx-1" style="color: #2c2c2c;"><i class="bi bi-pinterest"></i></a>
+    </p>
+
+   <form class="mt-3" onsubmit="return false;">
+  <div class="row justify-content-center">
+    <div class="col-md-6 col-10">
+      <input type="email" id="newsletterEmail" class="form-control mb-2" placeholder="Abonnez-vous à notre newsletter">
+      <button id="subscribeBtn" class="btn btn-custom w-100">S’inscrire</button>
+      <div id="message" class="mt-2"></div>
+    </div>
+  </div>
+</form>
+
+
+    <p class="mt-4 mb-0" style="font-size: 0.9rem;">&copy; 2025 Savon D’Evel. Tous droits réservés.</p>
+  </div>
+</footer>
+
+  <!-- Scripts Bootstrap & AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+  disable: 'mobile'
+});
+
+  </script>
+    <!-- EmailJS Script -->
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
