@@ -35,11 +35,31 @@
 .text-white {
   color: #fff;
 }
-
+ body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f5f5dc;
+      color: #2c2c2c;
+    }
+    .btn-custom {
+      background-color: #2c2c2c;
+      color: white;
+      border-radius: 30px;
+    }
+    .card:hover {
+      transform: scale(1.03);
+      transition: transform 0.3s ease;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
 .btn-custom {
   background-color: #ffc107;
   color: #000;
 }
+.nav-link.active {
+  color: #fff;
+  background-color: #2c2c2c;
+  border-radius: 5px;
+}
+
 
 .carousel-item {
   opacity: 0;
